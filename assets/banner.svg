@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Awesome Edge Analytics and Intelligence Banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b14" />
+      <stop offset="50%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#091526" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#818cf8" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.45" />
+    </pattern>
+  </defs>
+
+  <!-- Background Layer -->
+  <rect width="1200" height="300" rx="16" fill="url(#bgGrad)" />
+  <rect width="1200" height="300" rx="16" fill="url(#grid)" />
+
+  <!-- Dynamic Background Orbs -->
+  <circle cx="220" cy="150" r="180" fill="url(#orb1)">
+    <animate attributeName="cx" values="200;260;200" dur="10s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="140;170;140" dur="8s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="980" cy="150" r="200" fill="url(#orb2)">
+    <animate attributeName="cx" values="1000;940;1000" dur="12s" repeatCount="indefinite" />
+    <animate attributeName="cy" values="160;125;160" dur="9s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Dynamic Edge Data-Flow Lines (Background) -->
+  <g fill="none" stroke-width="2" stroke-opacity="0.35">
+    <path d="M 0 235 Q 300 185 600 235 T 1200 235" stroke="#38bdf8" stroke-dasharray="10 10">
+      <animate attributeName="stroke-dashoffset" from="0" to="-40" dur="2.5s" repeatCount="indefinite" />
+    </path>
+    <path d="M 0 65 Q 350 105 700 65 T 1200 65" stroke="#2dd4bf" stroke-dasharray="8 12">
+      <animate attributeName="stroke-dashoffset" from="0" to="40" dur="3.2s" repeatCount="indefinite" />
+    </path>
+  </g>
+
+  <!-- Subtle Edge Node Dots -->
+  <g fill="#38bdf8" opacity="0.55">
+    <circle cx="140" cy="212" r="4">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="2.4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="1060" cy="82" r="4">
+      <animate attributeName="opacity" values="0.2;0.9;0.2" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <!-- Foreground Title & Subtitle (Always on top, unobstructed) -->
+  <g text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+    <text x="600" y="135" font-size="44" font-weight="800" fill="#f8fafc" letter-spacing="-0.5">
+      Awesome Edge Analytics &amp; Intelligence
+    </text>
+    <rect x="440" y="155" width="320" height="4" rx="2" fill="url(#accentGrad)" />
+    <text x="600" y="192" font-size="18" font-weight="500" fill="#cbd5e1">
+      Curated SaaS Platforms &amp; Open-Source Projects for IIoT, Edge Stream Processing &amp; Real-Time AI
+    </text>
+  </g>
+</svg>
