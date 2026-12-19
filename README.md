@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Edge AI & Edge Intelligence](https://palantir.com)**  
-
-  Mission-critical edge intelligence software deploying Foundry ontologies, real-time streaming analytics, and AI models onto ruggedized forward hardware with asynchronous cloud sync.
-
-
-
-- **[Litmus (Litmus Edge & Litmus Edge Manager)](https://litmus.io)**  
-
-  Industrial IoT edge data platform featuring 250+ native PLC/OT connectors, no-code edge analytics, local time-series storage, and centralized fleet orchestration for smart manufacturing.
-
-
-
-- **[FogHorn (Johnson Controls OpenBlue Edge)](https://johnsoncontrols.com)**  
-
-  Low-footprint industrial edge intelligence engine executing real-time complex event processing (CEP) and machine-learning inference directly on factory gateways and PLCs.
-
-
-
-- **[Crosser](https://crosser.io)**  
-
-  Low-code streaming analytics and integration platform engineered for edge and hybrid environments to filter, transform, and analyze high-velocity machine data before cloud ingestion.
-
-
-
-- **[ClearBlade](https://clearblade.com)**  
-
-  Enterprise IoT and edge computing software platform combining real-time stream processing, digital twins, rules engines, and offline-resilient edge gateways.
-
-
-
-- **[HiveMQ](https://hivemq.com)**  
-
-  Enterprise MQTT messaging and data movement platform connecting millions of IoT/edge devices with high availability, data hub schema validation, and Kafka/cloud streaming bridges.
-
-
-
-- **[Samsara (Connected Operations Cloud)](https://samsara.com)**  
-
-  Cloud and edge sensor platform processing real-time vehicle telematics, AI dashcam computer vision, and industrial equipment diagnostics across physical operations.
-
-
-
-- **[PTC ThingWorx](https://ptc.com)**  
-
-  Industrial IoT and edge analytics platform uniting OT device connectivity (Kepware), real-time anomaly detection, digital twin modeling, and augmented reality maintenance workflows.
-
-
-
-- **[AWS IoT Greengrass](https://amazon.com)**  
-
-  Open-source-backed edge runtime and cloud service enabling devices to act locally on generated data, execute Lambda/Docker components, run local ML inference, and sync with AWS IoT Core.
-
-
-
-- **[Microsoft Azure IoT Edge](https://microsoft.com)**  
-
-  Cloud-managed edge runtime deploying containerized Azure Stream Analytics, Azure Machine Learning models, and custom modules onto Linux and Windows edge gateways.
+| Product | Description | Starting Pricing | Free Tier / Trial Limits | Company Size (Revenue) |
+| --- | --- | --- | --- | --- |
+| **[AWS IoT Greengrass](https://amazon.com)** | Open-source-backed edge runtime and cloud service enabling devices to act locally on generated data, execute Lambda/Docker components, run local ML inference, and sync with AWS IoT Core. | $0.16/device/month (after free tier; AWS IoT Core messaging billed separately) | 12-month free tier: first 3 Greengrass Core devices/month free; AWS IoT Core includes 2.25M connection minutes & 500K messages/month for 12 months. | ~$575B+ (Amazon) |
+| **[Microsoft Azure IoT Edge](https://microsoft.com)** | Cloud-managed edge runtime deploying containerized Azure Stream Analytics, Azure Machine Learning models, and custom modules onto Linux and Windows edge gateways. | Free open-source runtime; Azure IoT Hub Standard S1 starts at $25/month (400K messages/day); Stream Analytics on IoT Edge ~$1/device/month | Forever-free Azure IoT Hub F1 tier: up to 8,000 messages/day (unlimited devices, basic management; drops messages if exceeded). | ~$245B+ (Microsoft) |
+| **[FogHorn (Johnson Controls OpenBlue Edge)](https://johnsoncontrols.com)** | Low-footprint industrial edge intelligence engine executing real-time complex event processing (CEP) and machine-learning inference directly on factory gateways and PLCs. | Enterprise 1-year or 3-year subscription contracts (sales-quoted based on portfolio size & hardware mix) | No public self-serve free tier; evaluation via sales-led demos and scoped proof-of-concept (POC) pilots. | ~$23B+ (Johnson Controls) |
+| **[Palantir Edge AI & Edge Intelligence](https://palantir.com)** | Mission-critical edge intelligence software deploying Foundry ontologies, real-time streaming analytics, and AI models onto ruggedized forward hardware with asynchronous cloud sync. | Enterprise multi-year contracts (typically $100K–$1M+/year based on compute/storage & deployment scope) | Free Palantir AIP Developer Tier (sandbox with capped users & object types for learning); enterprise evaluations via structured AIP Bootcamps. | ~$2.8B+ (Palantir) |
+| **[PTC ThingWorx](https://ptc.com)** | Industrial IoT and edge analytics platform uniting OT device connectivity (Kepware), real-time anomaly detection, digital twin modeling, and augmented reality maintenance workflows. | Enterprise annual subscriptions (sales-quoted based on connected assets, deployment & modules) | No permanent free tier; cloud-hosted sandbox trials phased out; evaluation via sales-led demos (licensed customers can spin up local dev instances). | ~$2.3B+ (PTC) |
+| **[Samsara (Connected Operations Cloud)](https://samsara.com)** | Cloud and edge sensor platform processing real-time vehicle telematics, AI dashcam computer vision, and industrial equipment diagnostics across physical operations. | ~$27–$33+/vehicle/month (billed annually, 3-year min. term) + ~$99–$200+ upfront hardware | 30-day hardware/software trial via sales (trial hardware must be returned before day 30 or it converts to a paid purchase). | ~$1.2B+ (Samsara) |
+| **[Litmus (Litmus Edge & Litmus Edge Manager)](https://litmus.io)** | Industrial IoT edge data platform featuring 250+ native PLC/OT connectors, no-code edge analytics, local time-series storage, and centralized fleet orchestration for smart manufacturing. | Foundation Tier starts at $1,500/month per site | Forever-free Developer Edition: all features & 250+ OT drivers unlocked, resets every 2 hours; 15-day production trials available via sales. | ~$35M+ est. |
+| **[HiveMQ](https://hivemq.com)** | Enterprise MQTT messaging and data movement platform connecting millions of IoT/edge devices with high availability, data hub schema validation, and Kafka/cloud streaming bridges. | HiveMQ Cloud Starter from ~$0.34/hour (~$250+/month) + ~$0.80/M messages; self-managed Launch tier from $299/month | Free Lab tier (self-managed): $0, capped at 25 connections and 25 messages/second (30-day renewable license). | ~$27M est. ARR |
+| **[ClearBlade](https://clearblade.com)** | Enterprise IoT and edge computing software platform combining real-time stream processing, digital twins, rules engines, and offline-resilient edge gateways. | IoT Core billed per-MB after free tier; Edge/Enterprise Platform via per-device SaaS licensing | ClearBlade IoT Core forever-free tier: first 250 MB/month free; no public self-serve free tier for Edge Platform (POCs via sales). | ~$6.2M–$7.2M est. |
+| **[Crosser](https://crosser.io)** | Low-code streaming analytics and integration platform engineered for edge and hybrid environments to filter, transform, and analyze high-velocity machine data before cloud ingestion. | Custom pricing by edition (IPA by data volume; IIoT by flows, tags & sites) | Forever-free Plan (IPA): 1 user, unlimited flows, 100 MB/month data, 1 self-hosted node, 1 cloud sandbox; 30-day free trial for IIoT Edition. | ~$2.5M est. ARR |
 
 
 
